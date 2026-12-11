@@ -1,6 +1,6 @@
 Welcome to my C++ repository! <br>
 This repository contains my C++ practice programs and small projects created while learning programming and improving my coding skills. <br>
-📚 Topics Covered
+📚 Topics Covered <br>
 C++ Basics <br>
 Variables & Data Types <br>
 Conditions & Loops <br>
